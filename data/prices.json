@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T07:53:54.122Z",
+  "updatedAt": "2026-12-04T08:10:17.762Z",
   "currency": "EUR",
   "offers": [
     {
@@ -9,16 +9,16 @@
       "currency": "EUR",
       "url": "https://www.primor.eu/es_es/biotherm-biotherm-aquasource-hyalu-plump-gel-hidratante-106300.html",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:43:01.339Z"
+      "checked_at": "2026-12-04T08:00:23.460Z"
     },
     {
       "product_id": "auto-avene-tolerance-control-crema-calmante-reparadora",
       "store": "Primor",
-      "price": 21.01,
+      "price": 19.98,
       "currency": "EUR",
       "url": "https://www.primor.eu/es_es/avene-tolerance-control-crema-calmante-reparadora-106638.html",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:43:02.802Z"
+      "checked_at": "2026-12-04T08:00:27.096Z"
     },
     {
       "product_id": "auto-biotherm-force-supreme-gel-antiage",
@@ -27,7 +27,7 @@
       "currency": "EUR",
       "url": "https://www.primor.eu/es_es/biotherm-force-supreme-gel-antiage-106517.html",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:43:04.145Z"
+      "checked_at": "2026-12-04T08:00:28.424Z"
     },
     {
       "product_id": "auto-biotherm-serum-antiedad-blue-therapy-accelerated-biotherm",
@@ -36,7 +36,7 @@
       "currency": "EUR",
       "url": "https://www.primor.eu/es_es/biotherm-serum-antiedad-blue-therapy-accelerated-biotherm-106217.html",
       "availability": "https://schema.org/OutOfStock",
-      "checked_at": "2026-12-03T07:43:05.484Z"
+      "checked_at": "2026-12-04T08:00:29.752Z"
     },
     {
       "product_id": "auto-bella-aurora-splendor-10-dia",
@@ -45,7 +45,7 @@
       "currency": "EUR",
       "url": "https://www.primor.eu/es_es/bella-aurora-splendor-10-dia-106237.html",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:43:06.824Z"
+      "checked_at": "2026-12-04T08:00:31.081Z"
     },
     {
       "product_id": "auto-avene-cicalfate-crema-reparadora-protectora",
@@ -54,16 +54,7 @@
       "currency": "EUR",
       "url": "https://www.primor.eu/es_es/avene-cicalfate-crema-reparadora-111253.html",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:43:08.167Z"
-    },
-    {
-      "product_id": "auto-avene-cleanance-gel-limpiador-facial-acne-piel-grasa",
-      "store": "Primor",
-      "price": 15.94,
-      "currency": "EUR",
-      "url": "https://www.primor.eu/es_es/avene-cleanance-gel-limpiador-facial-108004.html",
-      "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:43:09.508Z"
+      "checked_at": "2026-12-04T08:00:32.409Z"
     },
     {
       "product_id": "auto-abbott-pediasure-polvo-sabor-chocolate",
@@ -72,7 +63,7 @@
       "currency": "EUR",
       "url": "https://www.primor.eu/es_es/abbott-pediasure-polvo-sabor-chocolate-104802.html",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:43:10.847Z"
+      "checked_at": "2026-12-04T08:00:35.066Z"
     },
     {
       "product_id": "auto-biotherm-blue-pro-retinol-crema-multi-correctora",
@@ -81,16 +72,16 @@
       "currency": "EUR",
       "url": "https://www.primor.eu/es_es/biotherm-blue-pro-retinol-crema-multi-correctora-106332.html",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:43:14.400Z"
+      "checked_at": "2026-12-04T08:00:36.393Z"
     },
     {
       "product_id": "auto-bella-aurora-crema-color-anti-manchas-spf-50",
       "store": "Primor",
-      "price": 14.49,
+      "price": 18.95,
       "currency": "EUR",
       "url": "https://www.primor.eu/es_es/bella-aurora-crema-color-anti-manchas-spf-50-109537.html",
       "availability": "https://schema.org/OutOfStock",
-      "checked_at": "2026-12-03T07:43:15.739Z"
+      "checked_at": "2026-12-04T08:00:37.721Z"
     },
     {
       "product_id": "auto-avene-tolerance-hydra-10-crema-hidratante",
@@ -99,7 +90,7 @@
       "currency": "EUR",
       "url": "https://www.primor.eu/es_es/avene-tolerance-hydra-10-crema-hidratante-60868.html",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:43:17.079Z"
+      "checked_at": "2026-12-04T08:00:39.049Z"
     },
     {
       "product_id": "auto-bella-aurora-crema-antimanchas-doble-fuerza-mate-original-piel-mixta",
@@ -108,7 +99,7 @@
       "currency": "EUR",
       "url": "https://www.primor.eu/es_es/bella-aurora-crema-antimanchas-doble-fuerza-mate-original-piel-mixta-15260.html",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:43:18.420Z"
+      "checked_at": "2026-12-04T08:00:40.376Z"
     },
     {
       "product_id": "auto-ana-maria-lajusticia-colageno-con-magnesio-y-vitamina-c-polvo-sabor-fresa",
@@ -117,25 +108,25 @@
       "currency": "EUR",
       "url": "https://www.primor.eu/es_es/ana-maria-lajusticia-colageno-con-magnesio-y-vitamina-c-130264.html",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:43:22.305Z"
+      "checked_at": "2026-12-04T08:00:44.099Z"
     },
     {
       "product_id": "auto-avene-hyaluron-activ-b3-crema-regeneracion-celular-recarga",
       "store": "Primor",
-      "price": 26.79,
+      "price": 31.95,
       "currency": "EUR",
       "url": "https://www.primor.eu/es_es/avene-hyaluron-activ-b3-crema-regeneracion-celular-recarga-72325.html",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:43:23.644Z"
+      "checked_at": "2026-12-04T08:00:47.574Z"
     },
     {
       "product_id": "auto-biotherm-crema-antiarrugas-de-noche-blue-therapy",
       "store": "Primor",
-      "price": 40.79,
+      "price": 48.99,
       "currency": "EUR",
       "url": "https://www.primor.eu/es_es/biotherm-crema-antiarrugas-de-noche-blue-therapy-14328.html",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:43:26.603Z"
+      "checked_at": "2026-12-04T08:00:50.607Z"
     },
     {
       "product_id": "auto-biotherm-blue-pro-retinol-contorno-de-ojos",
@@ -144,7 +135,7 @@
       "currency": "EUR",
       "url": "https://www.primor.eu/es_es/biotherm-blue-pro-retinol-contorno-de-ojos-83831.html",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:43:27.945Z"
+      "checked_at": "2026-12-04T08:00:51.936Z"
     },
     {
       "product_id": "auto-beauty-drops-voluminizador-de-labios-con-acido-hialuronico",
@@ -153,7 +144,7 @@
       "currency": "EUR",
       "url": "https://www.primor.eu/es_es/beauty-drops-voluminizador-de-labios-con-acido-hialuronico-97411.html",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:43:29.285Z"
+      "checked_at": "2026-12-04T08:00:53.264Z"
     },
     {
       "product_id": "auto-biotherm-blue-peptides-uplift-crema-de-noche-reafirmante",
@@ -162,7 +153,16 @@
       "currency": "EUR",
       "url": "https://www.primor.eu/es_es/biotherm-blue-peptides-uplift-crema-de-noche-reafirmante-94789.html",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:43:30.624Z"
+      "checked_at": "2026-12-04T08:00:54.592Z"
+    },
+    {
+      "product_id": "auto-biotherm-lait-corporel-crema-corporal-antisequedad",
+      "store": "Primor",
+      "price": 17.72,
+      "currency": "EUR",
+      "url": "https://www.primor.eu/es_es/biotherm-lait-corporel-l-original-leche-corporal-hidratante-11920.html",
+      "availability": "https://schema.org/InStock",
+      "checked_at": "2026-12-04T08:00:57.996Z"
     },
     {
       "product_id": "auto-avene-hyaluron-activ-b3-crema-de-noche",
@@ -171,7 +171,7 @@
       "currency": "EUR",
       "url": "https://www.primor.eu/es_es/avene-hyaluron-activ-b3-crema-de-noche-70326.html",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:43:33.303Z"
+      "checked_at": "2026-12-04T08:00:59.327Z"
     },
     {
       "product_id": "auto-arganour-radiance-serum-facial-con-acido-hialuronico-y-centella-asiatica",
@@ -180,7 +180,7 @@
       "currency": "EUR",
       "url": "https://www.primor.eu/es_es/arganour-radiance-serum-facial-con-acido-hialuronico-y-centella-asiatica-60448.html",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:43:34.642Z"
+      "checked_at": "2026-12-04T08:01:00.656Z"
     },
     {
       "product_id": "auto-arganour-elixir-contorno-de-ojos",
@@ -189,16 +189,16 @@
       "currency": "EUR",
       "url": "https://www.primor.eu/es_es/arganour-elixir-contorno-de-ojos-con-higo-chumbo-y-cafeina-77919.html",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:43:37.698Z"
+      "checked_at": "2026-12-04T08:01:03.712Z"
     },
     {
       "product_id": "auto-bioderma-sensibio-ar-crema-para-rosacea",
       "store": "Primor",
-      "price": 19.01,
+      "price": 20.95,
       "currency": "EUR",
       "url": "https://www.primor.eu/es_es/bioderma-sensibio-ar-crema-14482.html",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:43:41.022Z"
+      "checked_at": "2026-12-04T08:01:07.249Z"
     },
     {
       "product_id": "auto-beauty-of-joseon-dynasty-crema",
@@ -207,7 +207,7 @@
       "currency": "EUR",
       "url": "https://www.primor.eu/es_es/beauty-of-joseon-dynasty-crema-72288.html",
       "availability": "https://schema.org/OutOfStock",
-      "checked_at": "2026-12-03T07:43:42.360Z"
+      "checked_at": "2026-12-04T08:01:08.576Z"
     },
     {
       "product_id": "auto-avene-cleanance-hydra-crema-calmante",
@@ -216,7 +216,7 @@
       "currency": "EUR",
       "url": "https://www.primor.eu/es_es/avene-cleanance-hydra-crema-calmante-94035.html",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:43:45.891Z"
+      "checked_at": "2026-12-04T08:01:09.904Z"
     },
     {
       "product_id": "auto-avene-cleanance-comedomed-peeling-crema-intensiva-para-brote-de-granos",
@@ -225,7 +225,7 @@
       "currency": "EUR",
       "url": "https://www.primor.eu/es_es/avene-cleanance-comedomed-peeling-crema-anti-imperfecciones-113630.html",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:43:47.230Z"
+      "checked_at": "2026-12-04T08:01:13.419Z"
     },
     {
       "product_id": "auto-biotherm-life-plankton-regenerating-serum-antiedad",
@@ -234,7 +234,7 @@
       "currency": "EUR",
       "url": "https://www.primor.eu/es_es/biotherm-life-plankton-regenerating-serum-antiedad-106515.html",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:43:48.569Z"
+      "checked_at": "2026-12-04T08:01:14.749Z"
     },
     {
       "product_id": "auto-biotherm-force-supreme-serum-contorno-de-ojos",
@@ -243,7 +243,7 @@
       "currency": "EUR",
       "url": "https://www.primor.eu/es_es/biotherm-force-supreme-serum-contorno-de-ojos-14440.html",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:43:49.907Z"
+      "checked_at": "2026-12-04T08:01:16.075Z"
     },
     {
       "product_id": "auto-biotherm-aquapower-advanced-gel-spf14-hidratante",
@@ -252,7 +252,7 @@
       "currency": "EUR",
       "url": "https://www.primor.eu/es_es/biotherm-aquapower-advanced-gel-spf14-hidratante-17630.html",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:43:53.451Z"
+      "checked_at": "2026-12-04T08:01:17.402Z"
     },
     {
       "product_id": "auto-avene-hydrance-boost-serum-hidratante-concentrado",
@@ -261,7 +261,7 @@
       "currency": "EUR",
       "url": "https://www.primor.eu/es_es/avene-hydrance-boost-serum-hidratante-concentrado-75259.html",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:43:57.358Z"
+      "checked_at": "2026-12-04T08:01:21.230Z"
     },
     {
       "product_id": "auto-avene-dermabsolu-crema-intensiva-noche-remodeladora",
@@ -270,16 +270,16 @@
       "currency": "EUR",
       "url": "https://www.primor.eu/es_es/avene-eau-thermale-dermabsolu-crema-de-noche-intensiva-reestructurante-116514.html",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:44:00.036Z"
+      "checked_at": "2026-12-04T08:01:26.321Z"
     },
     {
       "product_id": "auto-avene-hyaluron-activ-b3-crema-regeneradora-celular-antiarrugas",
       "store": "Primor",
-      "price": 30.19,
+      "price": 37.94,
       "currency": "EUR",
       "url": "https://www.primor.eu/es_es/avene-hyaluron-activ-b3-crema-regenadora-de-dia-70325.html",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:44:01.376Z"
+      "checked_at": "2026-12-04T08:01:27.648Z"
     },
     {
       "product_id": "auto-biotherm-blue-peptides-uplift-spf30-crema-de-dia-reafirmante",
@@ -288,7 +288,7 @@
       "currency": "EUR",
       "url": "https://www.primor.eu/es_es/biotherm-blue-peptides-uplift-spf30-crema-de-dia-reafirmante-94790.html",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:44:02.836Z"
+      "checked_at": "2026-12-04T08:01:28.973Z"
     },
     {
       "product_id": "auto-avene-hydrance-ligera-emulsion-facial-hidratante",
@@ -297,16 +297,16 @@
       "currency": "EUR",
       "url": "https://www.primor.eu/es_es/avene-hydrance-ligera-emulsion-facial-hidratante-15778.html",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:44:04.174Z"
+      "checked_at": "2026-12-04T08:01:30.299Z"
     },
     {
       "product_id": "auto-cantabria-labs-endocare-renewal-retinol-serum",
       "store": "Primor",
-      "price": 39.02,
+      "price": 41.95,
       "currency": "EUR",
       "url": "https://www.primor.eu/es_es/cantabria-labs-endocare-renewal-retinol-serum-93199.html",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:44:09.478Z"
+      "checked_at": "2026-12-04T08:01:35.664Z"
     },
     {
       "product_id": "auto-cantabria-labs-endocare-radiance-c-ferulic-edafense-serum",
@@ -315,7 +315,7 @@
       "currency": "EUR",
       "url": "https://www.primor.eu/es_es/cantabria-labs-endocare-radiance-c-ferulic-edafense-serum-93158.html",
       "availability": "https://schema.org/OutOfStock",
-      "checked_at": "2026-12-03T07:44:10.816Z"
+      "checked_at": "2026-12-04T08:01:36.991Z"
     },
     {
       "product_id": "auto-cantabria-labs-endocare-renewal-retinol-intensive-serum",
@@ -324,7 +324,7 @@
       "currency": "EUR",
       "url": "https://www.primor.eu/es_es/cantabria-labs-endocare-renewal-retinol-intensive-serum-93198.html",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:44:12.155Z"
+      "checked_at": "2026-12-04T08:01:38.318Z"
     },
     {
       "product_id": "auto-cantabria-labs-neoretin-discrom-k-contorno-de-ojos-despigmentante",
@@ -333,7 +333,7 @@
       "currency": "EUR",
       "url": "https://www.primor.eu/es_es/cantabria-labs-neoretin-discrom-k-contorno-de-ojos-despigmentante-93298.html",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:44:13.494Z"
+      "checked_at": "2026-12-04T08:01:39.645Z"
     },
     {
       "product_id": "auto-cantu-shea-butter-natural-hair-moisturizing-activador-de-rizos",
@@ -342,7 +342,7 @@
       "currency": "EUR",
       "url": "https://www.primor.eu/es_es/cantu-shea-butter-natural-hair-moisturizing-activador-de-rizos-10776.html",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:44:14.831Z"
+      "checked_at": "2026-12-04T08:01:43.083Z"
     },
     {
       "product_id": "auto-cerave-sa-crema-alisadora-anti-rugosidades",
@@ -351,16 +351,16 @@
       "currency": "EUR",
       "url": "https://www.primor.eu/es_es/cerave-crema-alisadora-anti-rugosidades-106145.html",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:44:18.114Z"
+      "checked_at": "2026-12-04T08:01:46.315Z"
     },
     {
       "product_id": "auto-cerave-gel-crema-facial-oil-control",
       "store": "Primor",
-      "price": 13.55,
+      "price": 13.64,
       "currency": "EUR",
       "url": "https://www.primor.eu/es_es/cerave-gel-crema-facial-oil-control-108018.html",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:44:19.457Z"
+      "checked_at": "2026-12-04T08:01:47.642Z"
     },
     {
       "product_id": "auto-cerave-crema-hidratante-para-piel-seca-a-muy-seca",
@@ -369,7 +369,7 @@
       "currency": "EUR",
       "url": "https://www.primor.eu/es_es/cerave-crema-hidratante-106619.html",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:44:20.796Z"
+      "checked_at": "2026-12-04T08:01:48.969Z"
     },
     {
       "product_id": "auto-cerave-crema-reparadora-contorno-de-ojos",
@@ -378,16 +378,16 @@
       "currency": "EUR",
       "url": "https://www.primor.eu/es_es/cerave-crema-reparadora-contorno-de-ojos-15828.html",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:44:22.138Z"
+      "checked_at": "2026-12-04T08:01:50.297Z"
     },
     {
       "product_id": "auto-cerave-locion-hidratante-facial-spf-50",
       "store": "Primor",
-      "price": 13.68,
+      "price": 14.09,
       "currency": "EUR",
       "url": "https://www.primor.eu/es_es/cerave-locion-hidratante-facial-spf-50-18169.html",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:44:23.479Z"
+      "checked_at": "2026-12-04T08:01:51.625Z"
     },
     {
       "product_id": "auto-cerave-locion-hidratante-rostro",
@@ -396,7 +396,7 @@
       "currency": "EUR",
       "url": "https://www.primor.eu/es_es/cerave-locion-hidratante-rostro-106620.html",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:44:24.826Z"
+      "checked_at": "2026-12-04T08:01:52.957Z"
     },
     {
       "product_id": "auto-cerave-limpiador-crema-espuma-hidratante",
@@ -405,43 +405,52 @@
       "currency": "EUR",
       "url": "https://www.primor.eu/es_es/cerave-limpiador-crema-espuma-hidratante-116342.html",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:44:26.167Z"
+      "checked_at": "2026-12-04T08:01:54.287Z"
     },
     {
       "product_id": "auto-apivita-apivita-espuma-de-limpeza-facial-e-olhos-3-em-1-com-azeitona-e-lava",
       "store": "Atida",
-      "price": 10.99,
+      "price": 13.54,
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/apivita-espuma-de-limpeza-3-em-1-facial-e-olhos-com-oliveira-e-lavanda-300ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:49:09.000Z"
+      "checked_at": "2026-12-04T08:05:31.234Z"
+    },
+    {
+      "product_id": "auto-bella-aurora-bella-aurora-cc-cream-creme-anti-manchas-tom-medio-fps50-30-ml",
+      "store": "Atida",
+      "price": 15.99,
+      "currency": "EUR",
+      "url": "https://www.atida.com/pt-pt/bella-aurora-cc-cream-creme-cor-anti-manchas-tom-medio-spf50-30ml",
+      "availability": "https://schema.org/InStock",
+      "checked_at": "2026-12-04T08:05:36.516Z"
     },
     {
       "product_id": "auto-frezyderm-frezyderm-protetor-solar-veludo-facial-fps50-cor-50-ml",
       "store": "Atida",
-      "price": 14.99,
+      "price": 17.99,
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/frezyderm-velvet-sun-screen-facial-spf50-cor-50ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:49:14.156Z"
+      "checked_at": "2026-12-04T08:05:36.516Z"
     },
     {
       "product_id": "auto-frezyderm-frezyderm-protetor-solar-veludo-facial-fps50-cor-2x50-ml",
       "store": "Atida",
-      "price": 35.99,
+      "price": 39.89,
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/frezyderm-velvet-sun-screen-facial-spf50-cor-2x50-ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:49:14.156Z"
+      "checked_at": "2026-12-04T08:05:36.516Z"
     },
     {
       "product_id": "auto-ainara-ainara-gel-hidratante-vaginal-30-gr",
       "store": "Atida",
-      "price": 13.29,
+      "price": 14.24,
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/italfarmaco-ainara-gel-hidratante-vaginal-30g",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:49:20.810Z"
+      "checked_at": "2026-12-04T08:05:41.937Z"
     },
     {
       "product_id": "auto-cumlaude-lab-cumlaude-lab-lubripiu-creme-vulvar-hidratante-30-ml",
@@ -450,16 +459,16 @@
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/cumlaude-lubripiu-creme-vulvar-hidratante-30ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:49:20.810Z"
+      "checked_at": "2026-12-04T08:05:41.937Z"
     },
     {
       "product_id": "auto-cumlaude-lab-cumlaude-lab-clx-ovulos-hidratantes-e-calmantes-10-unidades",
       "store": "Atida",
-      "price": 10.99,
+      "price": 12.99,
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/cumlaude-cumlaude-clx-clx-10-ovulos-vaginais",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:49:20.810Z"
+      "checked_at": "2026-12-04T08:05:41.937Z"
     },
     {
       "product_id": "auto-palomacare-palomacare-gel-hidratante-e-reparador-vaginal-6uds-x-5ml",
@@ -468,7 +477,7 @@
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/palomacare-gel-hidratante-e-reparador-vaginal-6uds-x-5ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:49:20.810Z"
+      "checked_at": "2026-12-04T08:05:41.937Z"
     },
     {
       "product_id": "auto-palomacare-palomacare-gel-vulvar-hidratante-e-reparador-30-ml",
@@ -477,7 +486,7 @@
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/palomacare-gel-vulvar-hidratante-e-reparador-30ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:49:20.810Z"
+      "checked_at": "2026-12-04T08:05:41.937Z"
     },
     {
       "product_id": "auto-beter-beter-escova-de-massagem-facial-de-fibra-natural-2-em-1",
@@ -486,16 +495,16 @@
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/beter-escova-massagem-facial-2-em-1-natural-fiber",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:49:27.143Z"
+      "checked_at": "2026-12-04T08:05:48.034Z"
     },
     {
       "product_id": "auto-geske-escova-facial-geske-sonic-thermo-6-em-1-branca",
       "store": "Atida",
-      "price": 35.99,
+      "price": 41.99,
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/escova-facial-geske-sonic-thermo-6-em-1-branca",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:49:27.143Z"
+      "checked_at": "2026-12-04T08:05:48.034Z"
     },
     {
       "product_id": "auto-lady-green-escova-de-limpeza-facial-lady-green-ultra-soft-1-unidade",
@@ -504,43 +513,43 @@
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/escova-de-limpeza-facial-lady-green-ultra-soft-1-unidade",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:49:27.143Z"
+      "checked_at": "2026-12-04T08:05:48.034Z"
     },
     {
       "product_id": "auto-geske-escova-de-limpeza-facial-geske-sonic-5-em-1-branca",
       "store": "Atida",
-      "price": 22.99,
+      "price": 29.99,
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/escova-de-limpeza-facial-geske-sonic-5-em-1-branca",
       "availability": "https://schema.org/OutOfStock",
-      "checked_at": "2026-12-03T07:49:27.143Z"
+      "checked_at": "2026-12-04T08:05:48.034Z"
     },
     {
       "product_id": "auto-geske-escova-de-limpeza-facial-4-em-1-geske-preta",
       "store": "Atida",
-      "price": 7.99,
+      "price": 9.99,
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/escova-de-limpeza-facial-4-em-1-geske-preta",
       "availability": "https://schema.org/OutOfStock",
-      "checked_at": "2026-12-03T07:49:27.143Z"
+      "checked_at": "2026-12-04T08:05:48.034Z"
     },
     {
       "product_id": "auto-weleda-weleda-2-em-1-gel-de-limpeza-facial-e-barba-100-ml",
       "store": "Atida",
-      "price": 8.99,
+      "price": 10.51,
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/weleda-2-em-1-gel-de-limpeza-facial-e-barba-100-ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:49:30.964Z"
+      "checked_at": "2026-12-04T08:05:51.549Z"
     },
     {
       "product_id": "auto-nivea-gel-de-limpeza-facial-nivea-men-hydrocare-100-ml",
       "store": "Atida",
-      "price": 3.99,
+      "price": 4.75,
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/gel-de-limpeza-facial-nivea-men-hydrocare-100-ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:49:30.964Z"
+      "checked_at": "2026-12-04T08:05:51.549Z"
     },
     {
       "product_id": "auto-alma-secret-alma-secret-gel-facial-purificante-propolis-laminaria-200-ml",
@@ -549,7 +558,7 @@
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/gel-facial-purificante-alma-secret-propolis-and-laminaria-200-ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:49:30.964Z"
+      "checked_at": "2026-12-04T08:05:51.549Z"
     },
     {
       "product_id": "auto-clinique-clinique-limpador-facial-masculino-200-ml",
@@ -558,7 +567,7 @@
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/clinique-men-produto-de-limpeza-facial-200-ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:49:30.964Z"
+      "checked_at": "2026-12-04T08:05:51.549Z"
     },
     {
       "product_id": "auto-manetik-manetik-espuma-de-limpeza-facial-100-ml",
@@ -567,7 +576,7 @@
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/manetik-espuma-de-limpeza-facial-100-ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:49:30.964Z"
+      "checked_at": "2026-12-04T08:05:51.549Z"
     },
     {
       "product_id": "auto-bulldog-skincare-bulldog-skincare-facial-care-bag-gel-de-barbear-limpador-c",
@@ -576,7 +585,7 @@
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/bolsa-de-higiene-pessoal-bulldog-gel-de-barbear-175-ml-limpador-150-hidratante-10-ml",
       "availability": "https://schema.org/OutOfStock",
-      "checked_at": "2026-12-03T07:49:30.964Z"
+      "checked_at": "2026-12-04T08:05:51.549Z"
     },
     {
       "product_id": "auto-shiseido-shiseido-locao-hidratante-masculina-150-ml",
@@ -585,7 +594,7 @@
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/shiseido-men-hydrating-lotion-150-ml",
       "availability": "https://schema.org/OutOfStock",
-      "checked_at": "2026-12-03T07:49:30.964Z"
+      "checked_at": "2026-12-04T08:05:51.549Z"
     },
     {
       "product_id": "auto-feten-feten-limpador-facial-esfoliante-para-homens-bio-50-ml",
@@ -594,7 +603,7 @@
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/feten-limpador-facial-esfoliante-bio-50-ml",
       "availability": "https://schema.org/OutOfStock",
-      "checked_at": "2026-12-03T07:49:30.964Z"
+      "checked_at": "2026-12-04T08:05:51.549Z"
     },
     {
       "product_id": "auto-bulldog-skincare-bulldog-skincare-limpador-facial-original-150-ml",
@@ -603,7 +612,7 @@
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/bulldog-skincare-for-men-gel-de-limpeza-original-150-ml",
       "availability": "https://schema.org/OutOfStock",
-      "checked_at": "2026-12-03T07:49:30.964Z"
+      "checked_at": "2026-12-04T08:05:51.549Z"
     },
     {
       "product_id": "auto-l-oreal-men-expert-l-39-oreal-men-expert-magnesio-defesa-limpador-facial-10",
@@ -612,16 +621,16 @@
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/loreal-men-expert-limpiador-facial-magnesio-defense-100-ml",
       "availability": "https://schema.org/OutOfStock",
-      "checked_at": "2026-12-03T07:49:30.964Z"
+      "checked_at": "2026-12-04T08:05:51.549Z"
     },
     {
       "product_id": "auto-weleda-weleda-baby-creme-facial-de-calendula-50-ml",
       "store": "Atida",
-      "price": 7.99,
+      "price": 8.54,
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/weleda-creme-facial-bebe-calendula-50ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:49:34.882Z"
+      "checked_at": "2026-12-04T08:05:55.684Z"
     },
     {
       "product_id": "auto-mustela-mustela-hydra-baby-creme-facial-de-abacate-organico-40-ml",
@@ -630,7 +639,7 @@
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/mustela-hydra-bebe-hydra-bebe-cara-40ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:49:34.882Z"
+      "checked_at": "2026-12-04T08:05:55.684Z"
     },
     {
       "product_id": "auto-suavinex-suavinex-locao-hidratante-para-massagem-750-ml",
@@ -639,25 +648,16 @@
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/suavinex-locao-hidratante-massagem-750ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:49:34.882Z"
+      "checked_at": "2026-12-04T08:05:55.684Z"
     },
     {
       "product_id": "auto-weleda-locao-hidratante-weleda-baby-derma-200-ml",
       "store": "Atida",
-      "price": 13.99,
+      "price": 15.75,
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/weleda-leite-corporal-malva-branca-200ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:49:34.882Z"
-    },
-    {
-      "product_id": "auto-isdin-isdin-baby-naturals-nutraisdin-hidratante-facial-50-ml",
-      "store": "Atida",
-      "price": 15.99,
-      "currency": "EUR",
-      "url": "https://www.atida.com/pt-pt/isdin-baby-naturals-nutra-hidratante-facial-50ml",
-      "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:49:34.882Z"
+      "checked_at": "2026-12-04T08:05:55.684Z"
     },
     {
       "product_id": "auto-mustela-mustela-creme-hidratante-biologico-150-ml",
@@ -666,34 +666,25 @@
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/mustela-creme-hidratante-bio-150ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:49:34.882Z"
+      "checked_at": "2026-12-04T08:05:55.684Z"
     },
     {
-      "product_id": "auto-mustela-mustela-stelatopia-creme-facial-emoliente-40-ml",
+      "product_id": "auto-isdin-isdin-baby-naturals-nutraisdin-hidratante-facial-50-ml",
       "store": "Atida",
-      "price": 9.78,
+      "price": 15.99,
       "currency": "EUR",
-      "url": "https://www.atida.com/pt-pt/mustela-stelatopia-creme-emoliante-facial-stelatopia-40ml",
+      "url": "https://www.atida.com/pt-pt/isdin-baby-naturals-nutra-hidratante-facial-50ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:49:34.882Z"
+      "checked_at": "2026-12-04T08:05:55.684Z"
     },
     {
       "product_id": "auto-babe-babe-leite-corporal-hidratante-pediatrico-500-ml",
       "store": "Atida",
-      "price": 10.99,
+      "price": 12.99,
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/babe-pediatric-leite-hidratante-corporal-500ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:49:34.882Z"
-    },
-    {
-      "product_id": "auto-elifexir-elifexir-baby-care-leite-corporal-hidratante-reepitelizante-400-ml",
-      "store": "Atida",
-      "price": 12.99,
-      "currency": "EUR",
-      "url": "https://www.atida.com/pt-pt/elifexir-babycare-baby-care-leite-corporal-hidratante-reepitelizante-400ml",
-      "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:49:34.882Z"
+      "checked_at": "2026-12-04T08:05:55.684Z"
     },
     {
       "product_id": "auto-mustela-creme-facial-mustela-cold-cream-e-cera-de-abelha-40-ml",
@@ -702,25 +693,34 @@
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/mustela-cold-cream-creme-40ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:49:34.882Z"
+      "checked_at": "2026-12-04T08:05:55.684Z"
     },
     {
-      "product_id": "auto-mustela-mustela-creme-facial-hidratante-conforto-com-schisandra-organica-40",
+      "product_id": "auto-sebamed-sebamed-creme-protetor-facial-bebe-50-ml",
       "store": "Atida",
-      "price": 8.89,
+      "price": 12.99,
       "currency": "EUR",
-      "url": "https://www.atida.com/pt-pt/mustela-creme-facial-hidratante-confort-40ml",
+      "url": "https://www.atida.com/pt-pt/sebamed-baby-creme-protetora-facial-50ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:49:34.882Z"
+      "checked_at": "2026-12-04T08:05:55.684Z"
+    },
+    {
+      "product_id": "auto-suavinex-suavinex-o-meu-primeiro-creme-facial-50-ml",
+      "store": "Atida",
+      "price": 8.54,
+      "currency": "EUR",
+      "url": "https://www.atida.com/pt-pt/suavinex-meu-primeiro-creme-facial-50ml",
+      "availability": "https://schema.org/InStock",
+      "checked_at": "2026-12-04T08:05:55.684Z"
     },
     {
       "product_id": "auto-erborian-erborian-cc-cream-correcao-vermelha-40-ml",
       "store": "Atida",
-      "price": 26.99,
+      "price": 29.44,
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/erborian-cc-cream-corretor-de-rosacea-45ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:49:38.607Z"
+      "checked_at": "2026-12-04T08:05:59.777Z"
     },
     {
       "product_id": "auto-bioderma-bioderma-sensibio-ar-cc-cream-fps-50-cor-clara-40-ml",
@@ -729,43 +729,43 @@
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/bioderma-sensibio-ar-bb-cream-cor-claro-40ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:49:38.608Z"
+      "checked_at": "2026-12-04T08:05:59.777Z"
     },
     {
       "product_id": "auto-erborian-erborian-centella-creme-50-ml-cc-cream-corretor-vermelho-40-ml",
       "store": "Atida",
-      "price": 47.99,
+      "price": 58.99,
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/erborian-centella-creme-50-ml-cc-cream-corretor-vermelho-40-ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:49:38.608Z"
+      "checked_at": "2026-12-04T08:05:59.777Z"
     },
     {
       "product_id": "auto-erborian-erborian-cc-creme-clair-15-ml-hidratante-glow-20-ml",
       "store": "Atida",
-      "price": 16.99,
+      "price": 18.04,
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/erborian-cc-creme-clair-15-ml-hidratante-glow-20-ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:49:38.608Z"
+      "checked_at": "2026-12-04T08:05:59.777Z"
     },
     {
       "product_id": "auto-avene-avene-hydrance-light-bb-creme-hidratante-com-cor-fps30-40-ml",
       "store": "Atida",
-      "price": 18.99,
+      "price": 22.3,
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/avene-hydrance-optimale-creme-hidratante-com-cor-bb-hydrance-leve-spf30-40ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:49:38.608Z"
+      "checked_at": "2026-12-04T08:05:59.777Z"
     },
     {
-      "product_id": "auto-erborian-erborian-cc-cream-fps-30-clair-40-ml-cc-cream-fps-30-dore-40-ml",
+      "product_id": "auto-erborian-erborian-cc-creme-dore-15-ml-hidratante-glow-20-ml",
       "store": "Atida",
-      "price": 58.99,
+      "price": 17.09,
       "currency": "EUR",
-      "url": "https://www.atida.com/pt-pt/erborian-cc-cream-fps-30-clair-40-ml-cc-cream-fps-30-dore-40-ml",
+      "url": "https://www.atida.com/pt-pt/erborian-cc-creme-dore-15-ml-hidratante-glow-20-ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:49:38.608Z"
+      "checked_at": "2026-12-04T08:05:59.777Z"
     },
     {
       "product_id": "auto-beauty-of-joseon-balsamo-de-limpeza-radiance-beauty-of-joseon-100-ml",
@@ -774,43 +774,43 @@
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/balsamo-de-limpeza-radiance-beauty-of-joseon-100-ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:49:41.876Z"
+      "checked_at": "2026-12-04T08:06:04.398Z"
     },
     {
       "product_id": "auto-cosrx-cosrx-gel-de-limpeza-bom-dia-com-ph-baixo-150-ml",
       "store": "Atida",
-      "price": 11.51,
+      "price": 11.63,
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/cosrx-gel-limpador-de-dia-low-ph-good-150ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:49:41.876Z"
+      "checked_at": "2026-12-04T08:06:04.398Z"
     },
     {
       "product_id": "auto-tocobo-espuma-de-limpeza-facial-tocobo-com-argila-de-coco-150-ml",
       "store": "Atida",
-      "price": 8.72,
+      "price": 9.31,
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/espuma-de-limpeza-facial-tocobo-com-argila-de-coco-150-ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:49:41.876Z"
+      "checked_at": "2026-12-04T08:06:04.398Z"
     },
     {
       "product_id": "auto-nivea-nivea-sun-protecao-facial-sensivel-aos-uv-fps50-50-ml",
       "store": "Atida",
-      "price": 8.99,
+      "price": 10.99,
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/nivea-nivea-sun-protecao-facial-uv-sensitive-spf50-sun-50ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:49:47.887Z"
+      "checked_at": "2026-12-04T08:06:11.822Z"
     },
     {
       "product_id": "auto-atashi-atashi-cellular-pss-radiant-instant-skin-flash-peel-40-ml",
       "store": "Atida",
-      "price": 15.99,
+      "price": 19.86,
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/atashi-cellular-pss-radiant-instant-skin-flash-peel-40ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:49:51.017Z"
+      "checked_at": "2026-12-04T08:06:14.657Z"
     },
     {
       "product_id": "auto-cerave-cerave-limpador-hidratante-473-ml",
@@ -819,16 +819,16 @@
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/cerave-limpador-hidratante-473ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:49:57.290Z"
+      "checked_at": "2026-12-04T08:06:21.526Z"
     },
     {
       "product_id": "auto-loreal-paris-l-oreal-paris-revitalift-creme-de-dia-hidratante-50-ml",
       "store": "Atida",
-      "price": 8.99,
+      "price": 9.99,
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/l-oreal-revitalift-creme-de-dia-hidratante-50-ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:50:02.937Z"
+      "checked_at": "2026-12-04T08:06:28.195Z"
     },
     {
       "product_id": "auto-5-punto-5-5ponto5-absolut-retinol-3-30-ml",
@@ -837,16 +837,16 @@
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/5-punto-5-absolut-retinol-3-30-ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:50:09.171Z"
+      "checked_at": "2026-12-04T08:06:34.048Z"
     },
     {
       "product_id": "auto-loreal-paris-l-39-oreal-paris-creme-de-dia-revitalift-filler-fps50-50-ml",
       "store": "Atida",
-      "price": 14.99,
+      "price": 17.99,
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/loreal-paris-revitalift-creme-de-dia-com-fps-50-50-ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:50:11.946Z"
+      "checked_at": "2026-12-04T08:06:36.888Z"
     },
     {
       "product_id": "auto-ziaja-ziaja-bb-cream-pele-normal-seca-e-sensivel-fps15-tom-claro-50ml",
@@ -855,7 +855,7 @@
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/ziaja-bb-cream-pele-normal-seca-e-sensivel-spf15-tom-claro-50ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:50:18.065Z"
+      "checked_at": "2026-12-04T08:06:42.600Z"
     },
     {
       "product_id": "auto-hd-cosmetic-efficiency-creme-facial-redefinidor-de-eficiencia-cosmetica-hd-",
@@ -864,16 +864,16 @@
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/hd-cosmetic-efficiency-creme-facial-redefiner-50ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:50:23.930Z"
+      "checked_at": "2026-12-04T08:06:48.413Z"
     },
     {
       "product_id": "auto-loreal-paris-l-39-oreal-paris-revitalift-creme-hidratante-antirrugas-50-ml",
       "store": "Atida",
-      "price": 8.99,
+      "price": 9.99,
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/loreal-paris-revitalift-creme-hidratante-antirrugas-50-ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:50:26.680Z"
+      "checked_at": "2026-12-04T08:06:51.187Z"
     },
     {
       "product_id": "auto-acorelle-acorelle-creme-solar-facial-fps50-bio-50-ml",
@@ -882,7 +882,7 @@
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/acorelle-creme-solar-facial-spf50-bio-50ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:50:29.894Z"
+      "checked_at": "2026-12-04T08:06:54.422Z"
     },
     {
       "product_id": "auto-revlon-revlon-proyou-the-moisturizer-mascara-hidratante-500-ml",
@@ -891,16 +891,16 @@
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/revlon-proyou-the-moisturizer-mascara-hidratante-500-ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:50:32.784Z"
+      "checked_at": "2026-12-04T08:06:57.186Z"
     },
     {
       "product_id": "auto-sensilis-sensilis-eternalist-age-retinol-soro-30-ml",
       "store": "Atida",
-      "price": 39.99,
+      "price": 48.99,
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/sensilis-eternalist-age-retinol-serum-30ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:50:35.956Z"
+      "checked_at": "2026-12-04T08:06:59.897Z"
     },
     {
       "product_id": "auto-medik8-medik8-limpeza-radiante-de-superficie-150-ml",
@@ -909,7 +909,7 @@
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/medik8-surface-radiance-cleanse-150-ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:50:39.105Z"
+      "checked_at": "2026-12-04T08:07:02.719Z"
     },
     {
       "product_id": "auto-cerave-cerave-creme-hidratante-340-ml",
@@ -918,16 +918,16 @@
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/cerave-creme-hidratante-340ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:50:42.048Z"
+      "checked_at": "2026-12-04T08:07:05.873Z"
     },
     {
       "product_id": "auto-pediasure-pediasure-sabor-morango-850-gr",
       "store": "Atida",
-      "price": 35.99,
+      "price": 34.19,
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/pediasure-sabor-morango-850-gramas",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:50:47.853Z"
+      "checked_at": "2026-12-04T08:07:12.459Z"
     },
     {
       "product_id": "auto-natura-siberica-natura-siberica-peeling-facial-esfoliante-brilho-jovem-150-",
@@ -936,7 +936,7 @@
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/natura-siberica-peeling-facial-exfoliante-brilho-juvenil-150ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:50:56.220Z"
+      "checked_at": "2026-12-04T08:07:25.145Z"
     },
     {
       "product_id": "auto-ziaja-ziaja-jasmine-creme-facial-antirrugas-dia-fps6-50-ml",
@@ -945,7 +945,7 @@
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/ziaja-creme-facial-de-dia-anti-rugas-jasmim-spf6-50ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:50:59.407Z"
+      "checked_at": "2026-12-04T08:07:28.907Z"
     },
     {
       "product_id": "auto-sebamed-sebamed-clear-face-gel-hidratante-sem-oleo-50-ml",
@@ -954,16 +954,16 @@
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/sebamed-clear-face-gel-hidratante-oil-free-50ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:51:05.931Z"
+      "checked_at": "2026-12-04T08:07:36.936Z"
     },
     {
       "product_id": "auto-sesderma-sesderma-daeses-creme-lifting-50-ml",
       "store": "Atida",
-      "price": 31.99,
+      "price": 39.49,
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/sesderma-daeses-creme-lifting-50ml",
-      "availability": "https://schema.org/OutOfStock",
-      "checked_at": "2026-12-03T07:51:09.065Z"
+      "availability": "https://schema.org/InStock",
+      "checked_at": "2026-12-04T08:07:41.310Z"
     },
     {
       "product_id": "auto-ziaja-med-ziaja-med-creme-facial-protetor-antirrugas-fps-50-50-ml",
@@ -972,34 +972,34 @@
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/ziaja-med-creme-facial-protetora-anti-rugas-spf50-50ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:51:12.485Z"
+      "checked_at": "2026-12-04T08:07:45.242Z"
     },
     {
       "product_id": "auto-eucerin-eucerin-hyaluron-filler-creme-antienvelhecimento-para-pele-seca-50-",
       "store": "Atida",
-      "price": 29.99,
+      "price": 38.99,
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/eucerin-hyaluron-filler-dia-pele-seca-50ml",
       "availability": "https://schema.org/OutOfStock",
-      "checked_at": "2026-12-03T07:51:15.539Z"
+      "checked_at": "2026-12-04T08:07:50.029Z"
     },
     {
       "product_id": "auto-epaplus-epaplus-arthicare-po-antioxidante-para-ossos-sabor-baunilha-30-dias",
       "store": "Atida",
-      "price": 15.99,
+      "price": 18.99,
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/epa-plus-epaplus-arthicare-ossos-colagenio-silicio-magnesio-ac-hialuronico-sabor-baunilha",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:51:18.945Z"
+      "checked_at": "2026-12-04T08:07:53.631Z"
     },
     {
       "product_id": "auto-pediasure-pediasure-bebida-sabor-chocolate-4x200-ml",
       "store": "Atida",
-      "price": 10.99,
+      "price": 10.44,
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/pediasure-drink-sabor-chocolate-4x200ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:51:24.737Z"
+      "checked_at": "2026-12-04T08:08:01.492Z"
     },
     {
       "product_id": "auto-skinceuticals-skinceuticals-protect-locao-hidratante-ultra-facial-uv-defens",
@@ -1008,7 +1008,7 @@
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/skinceuticals-ultra-facial-defense-spf50-30-ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:51:27.628Z"
+      "checked_at": "2026-12-04T08:08:05.706Z"
     },
     {
       "product_id": "auto-kueshi-kueshi-creme-hidratante-vitamina-c-para-pele-mista-oleosa-50-ml",
@@ -1017,7 +1017,7 @@
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/kueshi-creme-dia-vitamina-c-frutos-vermelhos-50ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:51:30.380Z"
+      "checked_at": "2026-12-04T08:08:08.931Z"
     },
     {
       "product_id": "auto-la-roche-posay-la-roche-posay-anthelios-bruma-facial-invisivel-fps50-75-ml",
@@ -1026,7 +1026,7 @@
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/la-roche-posay-anthelios-bruma-invisivel-facial-spf50-75ml",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:51:36.882Z"
+      "checked_at": "2026-12-04T08:08:16.365Z"
     },
     {
       "product_id": "auto-moroccanoil-moroccanoil-champo-hidratante-250-ml",
@@ -1035,7 +1035,7 @@
       "currency": "EUR",
       "url": "https://www.atida.com/pt-pt/moroccanoil-champo-hidratante-de-oleo-250-ml",
       "availability": "https://schema.org/OutOfStock",
-      "checked_at": "2026-12-03T07:51:42.980Z"
+      "checked_at": "2026-12-04T08:08:22.467Z"
     },
     {
       "product_id": "auto-babaria-aloe-vera-24h-crema-facial-hidratante",
@@ -1044,7 +1044,7 @@
       "currency": "EUR",
       "url": "https://www.perfumesclub.com/es/babaria/babaria-aloe-vera-crema-hidratante-24-horas/p_00000001029/",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:52:09.644Z"
+      "checked_at": "2026-12-04T08:08:47.426Z"
     },
     {
       "product_id": "auto-babaria-aloe-vera-crema-facial-antiarrugas-con",
@@ -1053,7 +1053,7 @@
       "currency": "EUR",
       "url": "https://www.perfumesclub.com/es/babaria/babaria-aloe-vera-crema-antiarrugas/p_00000001030/",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:52:11.888Z"
+      "checked_at": "2026-12-04T08:08:49.330Z"
     },
     {
       "product_id": "auto-babaria-solar-adn-crema-facial-aloe-vera-spf50",
@@ -1062,16 +1062,16 @@
       "currency": "EUR",
       "url": "https://www.perfumesclub.com/es/babaria/babaria-crema-facial-spf50/p_00000001074/",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:52:14.282Z"
+      "checked_at": "2026-12-04T08:08:51.258Z"
     },
     {
       "product_id": "auto-mavala-nailactan-crema-nutritiva-de-u-241-as",
       "store": "Perfume's Club",
-      "price": 23.99,
+      "price": 25.99,
       "currency": "EUR",
       "url": "https://www.perfumesclub.com/es/mavala/mavala-nailactan-crema-nutr-unas/p_0000000982/",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:52:16.531Z"
+      "checked_at": "2026-12-04T08:08:53.201Z"
     },
     {
       "product_id": "auto-mavala-crema-para-cut-205-culas",
@@ -1080,43 +1080,43 @@
       "currency": "EUR",
       "url": "https://www.perfumesclub.com/es/mavala/mavala-crema-cuticulas/p_0000000983/",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:52:18.407Z"
+      "checked_at": "2026-12-04T08:08:55.184Z"
     },
     {
       "product_id": "auto-juvena-specialists-moisture-plus-gel-mask",
       "store": "Perfume's Club",
-      "price": 62.19,
+      "price": 79.29,
       "currency": "EUR",
       "url": "https://www.perfumesclub.com/es/juvena/specialists-moisture-plus-gel-mask/p_000100/",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:52:22.587Z"
+      "checked_at": "2026-12-04T08:08:57.087Z"
     },
     {
       "product_id": "auto-acqua-di-parma-collezione-barbiere-soft-shaving-cream-for-brush",
       "store": "Perfume's Club",
-      "price": 46.89,
+      "price": 44.99,
       "currency": "EUR",
       "url": "https://www.perfumesclub.com/es/acqua-di-parma/collezione-barbiere-soft-shaving-cream-for-brush/p_000200511/",
       "availability": "https://schema.org/OutOfStock",
-      "checked_at": "2026-12-03T07:52:26.915Z"
+      "checked_at": "2026-12-04T08:09:00.986Z"
     },
     {
       "product_id": "auto-juvena-skin-energy-moisture-cream",
       "store": "Perfume's Club",
-      "price": 41.68,
+      "price": 46.39,
       "currency": "EUR",
       "url": "https://www.perfumesclub.com/es/juvena/skin-energy-moisture-cream/p_000205/",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:52:29.428Z"
+      "checked_at": "2026-12-04T08:09:02.916Z"
     },
     {
       "product_id": "auto-juvena-skin-energy-moisture-cream-rich",
       "store": "Perfume's Club",
-      "price": 37.79,
+      "price": 37.99,
       "currency": "EUR",
       "url": "https://www.perfumesclub.com/es/juvena/skin-energy-moisture-cream-rich/p_000206/",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:52:32.479Z"
+      "checked_at": "2026-12-04T08:09:04.820Z"
     },
     {
       "product_id": "auto-juvena-skin-energy-moisture-eye-cream",
@@ -1125,7 +1125,7 @@
       "currency": "EUR",
       "url": "https://www.perfumesclub.com/es/juvena/skin-energy-moisture-eye-cream/p_000208/",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:52:34.354Z"
+      "checked_at": "2026-12-04T08:09:06.781Z"
     },
     {
       "product_id": "auto-sensai-cellular-performance-lift-remodelling-cream",
@@ -1134,7 +1134,7 @@
       "currency": "EUR",
       "url": "https://www.perfumesclub.com/es/sensai/sensai-cellular-performance-lift-remodelling-cream/p_00021/",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:52:36.750Z"
+      "checked_at": "2026-12-04T08:09:08.691Z"
     },
     {
       "product_id": "auto-sensai-cellular-performance-extra-intensive-cream",
@@ -1143,7 +1143,7 @@
       "currency": "EUR",
       "url": "https://www.perfumesclub.com/es/sensai/sensai-cellular-performance-extra-intensive-cream/p_0002110/",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:52:39.331Z"
+      "checked_at": "2026-12-04T08:09:10.649Z"
     },
     {
       "product_id": "auto-babaria-hyaluronic-acid-s-233-rum-ultrahidratante",
@@ -1152,7 +1152,7 @@
       "currency": "EUR",
       "url": "https://www.perfumesclub.com/es/babaria/hyaluronic-acid-serum-ultrahidratante/p_0006901/",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:52:43.243Z"
+      "checked_at": "2026-12-04T08:09:14.361Z"
     },
     {
       "product_id": "auto-babaria-retinol-serum-antiarrugas",
@@ -1161,7 +1161,7 @@
       "currency": "EUR",
       "url": "https://www.perfumesclub.com/es/babaria/retinol-serum-antiarrugas/p_000830/",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:52:47.654Z"
+      "checked_at": "2026-12-04T08:09:18.231Z"
     },
     {
       "product_id": "auto-rexaline-line-killer-crema-rica",
@@ -1170,7 +1170,7 @@
       "currency": "EUR",
       "url": "https://www.perfumesclub.com/es/rexaline/premium-line-killer-x-treme-regenerating-cream/p_0008444/",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:52:49.699Z"
+      "checked_at": "2026-12-04T08:09:20.178Z"
     },
     {
       "product_id": "auto-babaria-vitamin-c-crema-facial-antioxidante",
@@ -1179,7 +1179,7 @@
       "currency": "EUR",
       "url": "https://www.perfumesclub.com/es/babaria/vitamin-c-crema-facial-antioxidante/p_00106/",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:52:52.342Z"
+      "checked_at": "2026-12-04T08:09:22.155Z"
     },
     {
       "product_id": "auto-lea-sensitive-skin-crema-de-afeitar-con-brocha",
@@ -1188,7 +1188,7 @@
       "currency": "EUR",
       "url": "https://www.perfumesclub.com/es/lea/normal-shaving-cream/p_0013/",
       "availability": "https://schema.org/OutOfStock",
-      "checked_at": "2026-12-03T07:52:54.459Z"
+      "checked_at": "2026-12-04T08:09:24.057Z"
     },
     {
       "product_id": "auto-babaria-antimanchas-crema-intensiva-antiedad-noche",
@@ -1197,7 +1197,7 @@
       "currency": "EUR",
       "url": "https://www.perfumesclub.com/es/babaria/antimanchas-crema-intensiva-antiedad-noche/p_001444/",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:52:56.416Z"
+      "checked_at": "2026-12-04T08:09:26.029Z"
     },
     {
       "product_id": "auto-elemis-pro-collagen-marine-moisture-essence",
@@ -1206,7 +1206,7 @@
       "currency": "EUR",
       "url": "https://www.perfumesclub.com/es/elemis/pro-collagen-marine-moisture-essence/p_001583/",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:52:58.628Z"
+      "checked_at": "2026-12-04T08:09:27.969Z"
     },
     {
       "product_id": "auto-bareminerals-complexion-rescue-tinted-moisturizer-mineral-spf-30",
@@ -1215,7 +1215,7 @@
       "currency": "EUR",
       "url": "https://www.perfumesclub.com/es/bare-minerals/complexion-rescue-tinted-hydrating-gel-cream/p_0017111/",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:53:00.580Z"
+      "checked_at": "2026-12-04T08:09:29.910Z"
     },
     {
       "product_id": "auto-pond-s-cuidado-esencial-hidratante-h-piel-normal",
@@ -1224,7 +1224,7 @@
       "currency": "EUR",
       "url": "https://www.perfumesclub.com/es/ponds/essential-care-revitalising-moisturiser-cream/p_0018690/",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:53:02.970Z"
+      "checked_at": "2026-12-04T08:09:31.862Z"
     },
     {
       "product_id": "auto-eleven-australia-keep-my-curl-defining-cream",
@@ -1233,7 +1233,7 @@
       "currency": "EUR",
       "url": "https://www.perfumesclub.com/es/eleven-australia/keep-my-curl-defining-cream/p_001933/",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:53:04.859Z"
+      "checked_at": "2026-12-04T08:09:33.831Z"
     },
     {
       "product_id": "auto-eleven-australia-hydrate-my-hair-moisture-conditioner",
@@ -1242,7 +1242,7 @@
       "currency": "EUR",
       "url": "https://www.perfumesclub.com/es/eleven-australia/hydrate-my-hair-moisture-conditioner/p_0020999/",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:53:07.176Z"
+      "checked_at": "2026-12-04T08:09:35.733Z"
     },
     {
       "product_id": "auto-eucerin-ph5-crema-manos-piel-sensible",
@@ -1251,7 +1251,7 @@
       "currency": "EUR",
       "url": "https://www.perfumesclub.com/es/eucerin/eucerin-hand-cream/p_00250/",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:53:09.060Z"
+      "checked_at": "2026-12-04T08:09:37.689Z"
     },
     {
       "product_id": "auto-nivea-sun-facial-sensitive-spf50",
@@ -1260,7 +1260,7 @@
       "currency": "EUR",
       "url": "https://www.perfumesclub.com/es/nivea/sun-facial-sensitive-spf50/p_00264/",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:53:11.369Z"
+      "checked_at": "2026-12-04T08:09:39.616Z"
     },
     {
       "product_id": "auto-babaria-vitamin-e-body-cream-100-vegan",
@@ -1269,7 +1269,7 @@
       "currency": "EUR",
       "url": "https://www.perfumesclub.com/es/babaria/vitamin-e-body-cream-100-vegan/p_00328/",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:53:18.484Z"
+      "checked_at": "2026-12-04T08:09:45.416Z"
     },
     {
       "product_id": "auto-shu-uemura-urban-moisture-hydro-nourishing-shampoo-dry-hair",
@@ -1278,7 +1278,7 @@
       "currency": "EUR",
       "url": "https://www.perfumesclub.com/es/shu-uemura/urban-moisture-hydro-nourishing-shampoo-dry-hair/p_003481/",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:53:20.408Z"
+      "checked_at": "2026-12-04T08:09:47.347Z"
     },
     {
       "product_id": "auto-shu-uemura-urban-moisture-hydro-nourishing-conditioner-dry-hair",
@@ -1287,7 +1287,7 @@
       "currency": "EUR",
       "url": "https://www.perfumesclub.com/es/shu-uemura/urban-moisture-hydro-nourishing-conditioner-dry-hair/p_0034811/",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:53:22.877Z"
+      "checked_at": "2026-12-04T08:09:49.279Z"
     },
     {
       "product_id": "auto-babaria-vitamin-b3-body-cream-100-vegan",
@@ -1296,7 +1296,7 @@
       "currency": "EUR",
       "url": "https://www.perfumesclub.com/es/babaria/vitamin-b3-body-cream-100-vegan/p_003800/",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:53:25.170Z"
+      "checked_at": "2026-12-04T08:09:51.190Z"
     },
     {
       "product_id": "auto-glam-of-sweden-soft-cream-matte-lipstick",
@@ -1305,7 +1305,7 @@
       "currency": "EUR",
       "url": "https://www.perfumesclub.com/es/glam-of-sweden/soft-cream-matte-lipstick-02-nude-pink-4-gr/p_004678/",
       "availability": "https://schema.org/OutOfStock",
-      "checked_at": "2026-12-03T07:53:27.142Z"
+      "checked_at": "2026-12-04T08:09:53.131Z"
     },
     {
       "product_id": "auto-uriage-bariederm-crema-aislante-y-reparadora-soluci-243-n-antirozaduras-pie",
@@ -1314,16 +1314,16 @@
       "currency": "EUR",
       "url": "https://www.perfumesclub.com/es/new-uriage/bariederm-insulating-repairing-cream/p_00508/",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:53:29.225Z"
+      "checked_at": "2026-12-04T08:09:55.072Z"
     },
     {
       "product_id": "auto-elemis-dynamic-resurfacing-facial-wash",
       "store": "Perfume's Club",
-      "price": 25.89,
+      "price": 22.86,
       "currency": "EUR",
       "url": "https://www.perfumesclub.com/es/elemis/dynamic-resurfacing-facial-wash/p_007134/",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:53:31.329Z"
+      "checked_at": "2026-12-04T08:09:57.011Z"
     },
     {
       "product_id": "auto-ducray-dexyane-med-crema-calmante-eccemas",
@@ -1332,7 +1332,7 @@
       "currency": "EUR",
       "url": "https://www.perfumesclub.com/es/ducray/dexyane-med-crema/p_0073348/",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:53:33.384Z"
+      "checked_at": "2026-12-04T08:09:58.922Z"
     },
     {
       "product_id": "auto-taky-aceites-naturales-cera-divina-facial",
@@ -1341,16 +1341,16 @@
       "currency": "EUR",
       "url": "https://www.perfumesclub.com/es/taky/aceites-naturales-cera-divina-facial/p_00853/",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:53:35.959Z"
+      "checked_at": "2026-12-04T08:10:00.860Z"
     },
     {
       "product_id": "auto-bella-aurora-splendor-10-reafirmante-cuello-y-escote",
       "store": "Perfume's Club",
-      "price": 14,
+      "price": 14.98,
       "currency": "EUR",
       "url": "https://www.perfumesclub.com/es/bella-aurora/bella-aurora-splendor-reafirmante-cuello-y-escote/p_008600/",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:53:37.912Z"
+      "checked_at": "2026-12-04T08:10:02.860Z"
     },
     {
       "product_id": "auto-avene-cleanance-hydra-crema-calmante",
@@ -1359,7 +1359,7 @@
       "currency": "EUR",
       "url": "https://www.perfumesclub.com/es/avene/cleanance-hydra-cream/p_008911/",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:53:39.955Z"
+      "checked_at": "2026-12-04T08:10:04.822Z"
     },
     {
       "product_id": "auto-laboratoires-filorga-lift-mask-utra-lifting-mask",
@@ -1368,16 +1368,16 @@
       "currency": "EUR",
       "url": "https://www.perfumesclub.com/es/laboratoires-filorga/lift-mask-utra-lifting-mask/p_009582/",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:53:42.043Z"
+      "checked_at": "2026-12-04T08:10:06.852Z"
     },
     {
       "product_id": "auto-laboratoires-filorga-lift-structure-radiance-ultra-lifting-rosy-glow-fluid",
       "store": "Perfume's Club",
-      "price": 49.6,
+      "price": 50.2,
       "currency": "EUR",
       "url": "https://www.perfumesclub.com/es/laboratoires-filorga/lift-structure-radiance/p_009612/",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:53:44.241Z"
+      "checked_at": "2026-12-04T08:10:08.994Z"
     },
     {
       "product_id": "auto-cantu-for-natural-hair-coconut-curling-cream",
@@ -1386,7 +1386,7 @@
       "currency": "EUR",
       "url": "https://www.perfumesclub.com/es/cantu/for-natural-hair-coconut-curling-cream/p_010033/",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:53:46.633Z"
+      "checked_at": "2026-12-04T08:10:10.896Z"
     },
     {
       "product_id": "auto-eleven-australia-frizz-control-shaping-cream",
@@ -1395,7 +1395,7 @@
       "currency": "EUR",
       "url": "https://www.perfumesclub.com/es/eleven-australia/frizz-control-shaping-cream/p_010088/",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:53:48.590Z"
+      "checked_at": "2026-12-04T08:10:12.679Z"
     },
     {
       "product_id": "auto-jowae-vitamin-rich-moisturizing-revitalizing-eye-gel",
@@ -1404,7 +1404,7 @@
       "currency": "EUR",
       "url": "https://www.perfumesclub.com/es/jowae/vitamin-rich-moisturizing-revitalizing-eye-gel/p_01013/",
       "availability": "https://schema.org/OutOfStock",
-      "checked_at": "2026-12-03T07:53:50.606Z"
+      "checked_at": "2026-12-04T08:10:14.669Z"
     },
     {
       "product_id": "auto-proraso-classic-crema-preafeitado-con-aceite-de-eucalipto-y-mentol",
@@ -1413,7 +1413,7 @@
       "currency": "EUR",
       "url": "https://www.perfumesclub.com/es/proraso/classic-crema-pre-afeitado/p_010199/",
       "availability": "https://schema.org/InStock",
-      "checked_at": "2026-12-03T07:53:52.721Z"
+      "checked_at": "2026-12-04T08:10:16.475Z"
     }
   ],
   "source": "Datos estructurados públicos de páginas de tiendas; sujeto a disponibilidad y condiciones de acceso.",
