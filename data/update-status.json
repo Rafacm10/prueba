@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T06:00:10.497Z",
+  "updatedAt": "2026-12-21T15:51:52.621Z",
   "stores": [
     {
       "store": "Primor",
@@ -29,7 +29,7 @@
     {
       "store": "Notino",
       "productsFound": 0,
-      "error": "/sitemap.xml: HTTP 403 | categoría /cremas-hidratantes/: HTTP 403 | diagnóstico: enlacesCategoría=0, JSON-LD Product=0, categorías omitidas por robots=0"
+      "error": "categoría /cremas-hidratantes/: HTTP 403 | diagnóstico: enlacesCategoría=0, JSON-LD Product=0, categorías omitidas por robots=0"
     },
     {
       "store": "Perfume's Club",
