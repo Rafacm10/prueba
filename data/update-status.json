@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:53:26.024Z",
+  "updatedAt": "2026-12-21T06:00:10.497Z",
   "stores": [
     {
       "store": "Primor",
@@ -23,8 +23,8 @@
     },
     {
       "store": "Atida",
-      "productsFound": 72,
-      "error": "/pt-pt/ziaja-bb-cream-pele-normal-seca-e-sensivel-spf15-tom-claro-50ml: HTTP 503 | diagnóstico: enlacesCategoría=0, JSON-LD Product=209, categorías omitidas por robots=0"
+      "productsFound": 75,
+      "error": "diagnóstico: enlacesCategoría=0, JSON-LD Product=210, categorías omitidas por robots=0"
     },
     {
       "store": "Notino",
@@ -42,8 +42,8 @@
       "error": "No se pudo leer robots.txt (HTTP 403); tienda omitida por seguridad."
     }
   ],
-  "discoveredProducts": 160,
-  "offers": 160,
+  "discoveredProducts": 163,
+  "offers": 163,
   "limitations": [
     "El rastreo combina sitemaps públicos y categorías permitidas; limita el número de páginas por tienda. El estado incluye contadores de diagnóstico por tienda.",
     "Las tiendas pueden bloquear o cambiar sus páginas; 403/429 se respetan y no se evaden.",
