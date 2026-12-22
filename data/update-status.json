@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T14:24:18.217Z",
+  "updatedAt": "2026-12-22T23:21:58.217Z",
   "stores": [
     {
       "store": "Primor",
@@ -9,7 +9,7 @@
     {
       "store": "Druni",
       "productsFound": 0,
-      "error": "/sitemap.xml: HTTP 406 | /blog/sitemap_index.xml: HTTP 406 | categoría /cosmetica/facial/antiedad: HTTP 406 | diagnóstico: enlacesCategoría=600, JSON-LD Product=0, categorías omitidas por robots=0"
+      "error": "/sitemap.xml: HTTP 406 | /blog/sitemap_index.xml: HTTP 406 | categoría /cosmetica/facial/antiedad: HTTP 406 | diagnóstico: enlacesCategoría=200, JSON-LD Product=0, categorías omitidas por robots=0"
     },
     {
       "store": "Douglas",
