@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T15:51:52.621Z",
+  "updatedAt": "2026-12-22T00:55:57.913Z",
   "stores": [
     {
       "store": "Primor",
@@ -23,13 +23,13 @@
     },
     {
       "store": "Atida",
-      "productsFound": 75,
+      "productsFound": 76,
       "error": "diagnóstico: enlacesCategoría=0, JSON-LD Product=210, categorías omitidas por robots=0"
     },
     {
       "store": "Notino",
       "productsFound": 0,
-      "error": "categoría /cremas-hidratantes/: HTTP 403 | diagnóstico: enlacesCategoría=0, JSON-LD Product=0, categorías omitidas por robots=0"
+      "error": "/sitemap.xml: HTTP 403 | categoría /cremas-hidratantes/: HTTP 403 | diagnóstico: enlacesCategoría=0, JSON-LD Product=0, categorías omitidas por robots=0"
     },
     {
       "store": "Perfume's Club",
@@ -42,8 +42,8 @@
       "error": "No se pudo leer robots.txt (HTTP 403); tienda omitida por seguridad."
     }
   ],
-  "discoveredProducts": 163,
-  "offers": 163,
+  "discoveredProducts": 164,
+  "offers": 164,
   "limitations": [
     "El rastreo combina sitemaps públicos y categorías permitidas; limita el número de páginas por tienda. El estado incluye contadores de diagnóstico por tienda.",
     "Las tiendas pueden bloquear o cambiar sus páginas; 403/429 se respetan y no se evaden.",
